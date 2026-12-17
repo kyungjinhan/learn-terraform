@@ -1,3 +1,1 @@
-# learn-terraform
-learning terraform
-# learn terraform!
+learning terraform!
